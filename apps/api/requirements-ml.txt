@@ -1,0 +1,5 @@
+# Optional Tier-2 Studio Sound: DeepFilterNet3 ML denoise.
+# Large (~2GB, pulls CPU torch). Tier-1 DSP chain works without this.
+#   .venv/Scripts/pip install -r requirements-ml.txt
+torch --index-url https://download.pytorch.org/whl/cpu
+deepfilternet==0.5.6
