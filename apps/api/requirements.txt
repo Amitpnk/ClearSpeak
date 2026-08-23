@@ -1,0 +1,17 @@
+# Core API
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+
+# Media
+imageio-ffmpeg==0.5.1          # fallback ffmpeg binary if not on PATH
+numpy==2.2.1
+
+# ASR (CPU int8 via CTranslate2)
+faster-whisper==1.1.1
+requests==2.32.3          # undeclared transitive dep of faster-whisper 1.1.1
+
+# Dev
+pytest==8.3.4
+httpx==0.28.1
